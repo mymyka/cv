@@ -39,8 +39,27 @@
   columns: (1fr, auto),
   gutter: 1em,
   [
-    #text(weight: "bold", size: 11pt)[Python / AI Software Engineer] \
-    #text(style: "italic", size: 10pt, fill: rgb("#555555"))[Empat • Full-time • Hybrid]
+    #text(weight: "bold", size: 11pt)[Fullstack Python & AI Software Engineer] \
+    #text(style: "italic", size: 10pt, fill: rgb("#555555"))[VANTAGE by LetsData • Full-time • Remote]
+  ],
+  [
+    #align(right)[
+      #text(weight: "bold", size: 10pt)[Apr 2026 – Present] \
+      #text(size: 9pt, fill: rgb("#666666"))[New York, United States]
+    ]
+  ],
+)
+#v(0.35em)
+#set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
+// TODO: add bullet points describing your achievements at VANTAGE
+
+#v(0.4em)
+#grid(
+  columns: (1fr, auto),
+  gutter: 1em,
+  [
+    #text(weight: "bold", size: 11pt)[Fullstack Python & AI Backend Engineer] \
+    #text(style: "italic", size: 10pt, fill: rgb("#555555"))[Empat • Full-time • Remote]
   ],
   [
     #align(right)[
@@ -50,7 +69,6 @@
   ],
 )
 #v(0.35em)
-#set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
 - Optimized critical backend performance, went from 1 minute to couple of seconds loading, significantly improving system efficiency and user experience
 - Led scalable and maintainable backend architecture design and project
 - Migrated high-load logic from Firebase to custom infrastructure, reducing costs and improving control
@@ -61,8 +79,8 @@
   columns: (1fr, auto),
   gutter: 1em,
   [
-    #text(weight: "bold", size: 11pt)[Python / AI Software Engineer] \
-    #text(style: "italic", size: 10pt, fill: rgb("#555555"))[Freelance • Full-time • Remote]
+    #text(weight: "bold", size: 11pt)[Fullstack Python & AI Backend Engineer] \
+    #text(style: "italic", size: 10pt, fill: rgb("#555555"))[Self-Employed • Freelance • Remote]
   ],
   [
     #align(right)[
@@ -72,7 +90,6 @@
   ],
 )
 #v(0.35em)
-#set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
 - Fixed critical performance bugs
 - Improved conversion on marketing websites
 - Integrated A/B testing and feature flags
