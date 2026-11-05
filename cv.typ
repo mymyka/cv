@@ -3,11 +3,11 @@
 
 #align(center)[
   #box(
-    width: 3cm,
-    height: 3cm,
-    image("assets/profile.jpg", width: 3cm, height: 3cm, fit: "cover"),
+    width: 2.4cm,
+    height: 2.4cm,
+    image("assets/profile.jpg", width: 2.4cm, height: 2.4cm, fit: "cover"),
     clip: true,
-    radius: 150pt,
+    radius: 120pt,
   )
   #v(0.4em)
   #text(size: 24pt, weight: "bold")[Mykyta Kasianenko]
@@ -28,7 +28,7 @@
 
 // Section heading helper — uppercase, spaced, subtle
 #let section(title) = {
-  v(0.5em)
+  v(0.3em)
   text(size: 8pt, weight: "bold", fill: rgb("#888888"), tracking: 1.5pt, upper(title))
   v(0.35em)
 }
@@ -51,12 +51,12 @@
 )
 #v(0.35em)
 #set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
-- Introduced observability (logging, metrics, tracing), making maintenance faster and more efficient and shortening time to diagnose issues
+- Introduced observability (logging, metrics, tracing), making maintenance faster and more efficient
 - Built an alerting system so incidents are reported to developers immediately, reducing response time
 - Implemented CI/CD pipelines, automating build, test and deployment and saving significant developer time
 - Introduced industry-standard architecture practices, improving the codebase's scalability and maintainability
 
-#v(0.4em)
+#v(0.2em)
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
@@ -77,7 +77,7 @@
 - Migrated high-load logic from Firebase to custom infrastructure, reducing costs and improving control
 - Fixed critical production bugs, maintaining system stability and reliability
 
-#v(0.4em)
+#v(0.2em)
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
@@ -115,9 +115,7 @@
   ],
 )
 #v(0.35em)
-- Completed comprehensive computer science curriculum with strong academic performance
-- Gained expertise in software engineering principles, best practices, and modern development methodologies
-- Developed strong foundation in algorithms, data structures, system design, and problem-solving
+- Strong foundation in algorithms, data structures, system design, and software engineering
 
 #section("Technical Skills")
 
@@ -132,25 +130,6 @@
 
 #section("Languages")
 
-#set par(justify: false)
-#let lang(name, level, cefr) = {
-  grid(
-    columns: (auto, auto, 1fr),
-    column-gutter: 0.5em,
-    align: horizon,
-    text(weight: "bold", size: 10pt)[#name],
-    box(
-      fill: rgb("#eeeeee"),
-      radius: 3pt,
-      inset: (x: 5pt, y: 2pt),
-      text(size: 8pt, weight: "bold", fill: rgb("#444444"))[#cefr],
-    ),
-    text(size: 9pt, fill: rgb("#888888"))[],
-  )
-  v(0.2em)
-}
-
-#lang("English", "Full professional proficiency", "C1")
-#lang("Polish", "Limited working proficiency", "B1")
-#lang("Ukrainian", "Native or bilingual proficiency", "C2")
-#lang("Russian", "Native or bilingual proficiency", "C2")
+#text(size: 10pt)[
+  *English* (C1) #h(0.6em) • #h(0.6em) *Polish* (B1) #h(0.6em) • #h(0.6em) *Ukrainian* (C2) #h(0.6em) • #h(0.6em) *Russian* (C2)
+]
