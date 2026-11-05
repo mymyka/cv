@@ -51,7 +51,10 @@
 )
 #v(0.35em)
 #set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
-// TODO: add bullet points describing your achievements at VANTAGE
+- Introduced observability (logging, metrics, tracing), making maintenance faster and more efficient and shortening time to diagnose issues
+- Built an alerting system so incidents are reported to developers immediately, reducing response time
+- Implemented CI/CD pipelines, automating build, test and deployment and saving significant developer time
+- Introduced industry-standard architecture practices, improving the codebase's scalability and maintainability
 
 #v(0.4em)
 #grid(
