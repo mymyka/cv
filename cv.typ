@@ -1,3 +1,4 @@
+
 #set page(margin: (x: 0.5in, y: 0.4in))
 #set par(justify: true, leading: 0.65em)
 
@@ -45,16 +46,18 @@
   [
     #align(right)[
       #text(weight: "bold", size: 10pt)[Apr 2026 – Present] \
-      #text(size: 9pt, fill: rgb("#666666"))[New York, United States]
+      #text(size: 9pt, fill: rgb("#666666"))[Warsaw Metropolitan Area]
     ]
   ],
 )
 #v(0.35em)
 #set list(marker: [•], indent: 0.5em, body-indent: 0.5em)
-- Introduced observability (logging, metrics, tracing), making maintenance faster and more efficient
-- Built an alerting system so incidents are reported to developers immediately, reducing response time
-- Implemented CI/CD pipelines, automating build, test and deployment and saving significant developer time
-- Introduced industry-standard architecture practices, improving the codebase's scalability and maintainability
+- Led GDPR compliance across all microservices and internal services
+- Built an OAuth-secured MCP server exposing full portal functionality to AI agents
+- Rolled out industry-standard observability across all microservices
+- Redesigned system architecture to decouple data and backend teams, removing infrastructure bottlenecks and increasing delivery speed
+- Launched an automated QA pipeline with a reference implementation for other teams
+- Simplified internal infrastructure and reduced CPU and RAM usage, lowering costs and complexity
 
 #v(0.2em)
 #grid(
@@ -72,17 +75,16 @@
   ],
 )
 #v(0.35em)
-- Optimized critical backend performance, went from 1 minute to couple of seconds loading, significantly improving system efficiency and user experience
-- Led scalable and maintainable backend architecture design and project
-- Migrated high-load logic from Firebase to custom infrastructure, reducing costs and improving control
-- Fixed critical production bugs, maintaining system stability and reliability
+- Implemented industry-standard observability across all microservices
+- Defined and rolled out best practices and guidelines for Python projects, extended to FastAPI-style frameworks and Go services
+- Optimized resource usage and fixed system design flaws, improving reliability
 
 #v(0.2em)
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   [
-    #text(weight: "bold", size: 11pt)[Fullstack Python & AI Backend Engineer] \
+    #text(weight: "bold", size: 11pt)[Fullstack Python Backend Engineer] \
     #text(style: "italic", size: 10pt, fill: rgb("#555555"))[Self-Employed • Freelance • Remote]
   ],
   [
