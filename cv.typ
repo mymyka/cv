@@ -13,12 +13,12 @@
   #v(0.4em)
   #text(size: 24pt, weight: "bold")[Mykyta Kasianenko]
   #v(0.15em)
-  #text(size: 12pt, fill: rgb("#444444"))[Python & AI Software Engineer]
+  #text(size: 12pt, fill: rgb("#444444"))[Fullstask Python & AI Software Engineer]
   #v(0.3em)
   #text(size: 9pt, fill: rgb("#666666"))[
     #link("mailto:mykytakasianenko@gmail.com")[mykytakasianenko\@gmail.com] |
     +48 661 391 737 |
-    Poland, Bydgoszcz |
+    Poland, Warsaw Metropolitan Area |
     #link("https://www.linkedin.com/in/mykyta-kasianenko/")[
       #underline()[#text(fill: blue, weight: "bold")[LinkedIn]]
     ]
