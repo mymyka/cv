@@ -3,14 +3,6 @@
 #set par(justify: true, leading: 0.65em)
 
 #align(center)[
-  #box(
-    width: 2.4cm,
-    height: 2.4cm,
-    image("assets/profile.jpg", width: 2.4cm, height: 2.4cm, fit: "cover"),
-    clip: true,
-    radius: 120pt,
-  )
-  #v(0.4em)
   #text(size: 24pt, weight: "bold")[Mykyta Kasianenko]
   #v(0.15em)
   #text(size: 12pt, fill: rgb("#444444"))[Fullstask Python & AI Software Engineer]
